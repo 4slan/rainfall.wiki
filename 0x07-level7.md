@@ -89,12 +89,12 @@ Dump of assembler code for function fgets@plt:
    0x080483c6 <+6>:	push   $0x8
    0x080483cb <+11>:	jmp    0x80483a0
 End of assembler dump.
-(gdb) x/wx 0x8049918						# Check referencing address
+(gdb) x/wx 0x8049918					# Check referencing address
 0x8049918 <fgets@got.plt>:	0x080483c6 
 (gdb) set *0x8049918=0x080484f4				# Change value of address pointing from `fgets()` to `m()`
-(gdb) x/wx 0x8049918						# Address of GOT entry successfully changed
+(gdb) x/wx 0x8049918					# Address of GOT entry successfully changed
 0x8049918 <fgets@got.plt>:	0x080484f4
-(gdb) continue								# Execution of `m()`
+(gdb) continue					        # Execution of `m()`
 Continuing.
  - 1633277327
 ~~

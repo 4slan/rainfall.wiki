@@ -1,6 +1,6 @@
 Login as `bonus1`.
 ```shell
-┌──$ [~/42/2021/rainfall]
+┌──$ [~/42/2022/rainfall]
 └─>  ssh 192.168.0.19 -p 4242 -l bonus1
 bonus1@192.168.0.19's password: cd1f77a585965341c37a1774a1d1686326e1fc53aaa5459c840409d4d06523c9
   GCC stack protector support:            Enabled

@@ -1,6 +1,6 @@
 Login as `level1`.
 ```shell
-┌──$ [~/42/2021/rainfall]
+┌──$ [~/42/2022/rainfall]
 └─>  ssh 192.168.1.75 -p 4242 -l level1
 level1@192.168.1.75's password: 1fe8a524fa4bec01ca4ea2a869af2a02260d4a7d5fe7e7c24d8617e6dca12d3a
   GCC stack protector support:            Enabled

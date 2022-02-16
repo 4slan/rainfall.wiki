@@ -53,7 +53,7 @@ Dump of assembler code for function main:
    0x08048ede <+30>:	jne    0x8048f58 <main+152>
 ```
 
-Exploit and log to next level.
+Exploit and log on to the next level.
 ```shell
 level0@RainFall:~$ ./level0 423
 $

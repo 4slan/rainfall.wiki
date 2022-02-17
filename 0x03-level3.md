@@ -106,10 +106,10 @@ The following example how `%n` works.
 #include <stdio.h>
 int main(void)
 {
-  int m = 0;
-  printf("%d\n", m);
-  printf("hello%n\n", &m);
-  printf("%d\n", m);
+    int m = 0;
+    printf("%d\n", m);
+    printf("hello%n\n", &m);
+    printf("%d\n", m);
 }
 ```
 

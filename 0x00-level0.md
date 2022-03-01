@@ -1,3 +1,5 @@
+Hard-coded value.
+
 Login as `level0`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

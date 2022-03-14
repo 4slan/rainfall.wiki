@@ -1,3 +1,9 @@
+## TLTR;
+Use-After-Free (UAF) is a vulnerability related to incorrect use of dynamic memory during program operation.[¹](https://encyclopedia.kaspersky.com/glossary/use-after-free/)
+
+
+***
+
 Login as `level8`.
 ```shell
 ┌──$ [~/42/2022/rainfall]
@@ -197,5 +203,3 @@ cat /home/user/level9/.pass
 c542e581c5ba5162a85f767996e3247ed619ef6c6f7b76a59435545dc6259f8a
 ```
 As EUID is setted to `level9` it allows to read `.pass` file.
-
-Use-After-Free (UAF) is a vulnerability related to incorrect use of dynamic memory during program operation.[¹](https://encyclopedia.kaspersky.com/glossary/use-after-free/)

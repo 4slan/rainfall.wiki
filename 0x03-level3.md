@@ -1,5 +1,5 @@
 ## TLTR;
-`printft` format string attack.
+`printf()` format string attack.
 
 Write a value `0x40` (64)₁₀ into location of global variable `m` to pass conditional execution of a new shell.
 ***

@@ -1,5 +1,5 @@
 ### TLTR;
-Get user input and overwrite return address to jump on the heap.
+Get user input (shellcode+fill+@2jump)  and overwrite return address to jump on the heap.
 ***
 
 Login as `level2`.

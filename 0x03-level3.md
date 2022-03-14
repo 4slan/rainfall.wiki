@@ -1,7 +1,7 @@
 ## TLTR;
 `printft` format string attack.
 
-Write a value 64 into location `0x804988c` to pass conditional execution of a new shell.
+Write a value `0x40` (decimal `64`) into location of global variable `m` to pass conditional execution of a new shell.
 ***
 
 Login as `level3`.

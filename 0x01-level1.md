@@ -1,3 +1,7 @@
+### TLTR;
+The `gets()` function cannot be used securely. As the length of user's input is not checked it allows to overwrite return pointer `ESP`.
+***
+
 Login as `level1`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

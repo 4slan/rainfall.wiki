@@ -1,5 +1,5 @@
 ## TLTR;
-`strcpy()` arbitrarily change a running program's functionality through a buffer overflow attack by overwriting `EIP` address to execute `n()` function.
+`strcpy()` arbitrarily change a running program's functionality through a buffer overflow attack by overwriting function pointer from `m()` to `n()` function.
 ***
 
 Login as `level6`.

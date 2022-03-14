@@ -1,7 +1,7 @@
 ## TLTR;
 `printf()` format string attack.
 
-Overwrite GOT address of `exit()` function with address `o()`.
+Overwrite the address of `exit()` function in GOT with the address `o()`.
 ***
 
 Login as `level5`.

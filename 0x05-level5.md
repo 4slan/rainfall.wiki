@@ -1,3 +1,9 @@
+## TLTR;
+`printf()` format string attack.
+
+Overwrite GOT address of `exit()` function with address `o()`.
+***
+
 Login as `level5`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

@@ -1,7 +1,7 @@
 ## TLTR;
 Use-After-Free (UAF) is a vulnerability related to incorrect use of dynamic memory during program operation.[¹](https://encyclopedia.kaspersky.com/glossary/use-after-free/)
 
-
+After allocation of `auth`
 ***
 
 Login as `level8`.

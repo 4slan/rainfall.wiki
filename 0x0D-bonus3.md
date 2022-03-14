@@ -1,3 +1,7 @@
+## TLTR;
+
+***
+
 Login as `bonus3`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

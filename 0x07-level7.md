@@ -1,5 +1,5 @@
 ## TLTR;
-`strcpy()` change a running program's functionality through a buffer overflow attack by overwriting `fgets()` address in GOT to `m()` function.
+`strcpy()` change a running program's functionality through a buffer overflow attack by overwriting `puts()` address in GOT to `m()` function.
 ***
 
 Login as `level7`.

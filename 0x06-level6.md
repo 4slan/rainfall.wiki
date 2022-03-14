@@ -1,3 +1,7 @@
+## TLTR;
+`strcpy()` arbitrarily change a running program's functionality through a buffer overflow attack by overwriting `EIP` address to execute `n()` function.
+***
+
 Login as `level6`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

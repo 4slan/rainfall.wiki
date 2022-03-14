@@ -1,3 +1,7 @@
+### TLTR;
+Get user input and overwrite return address to jump on the heap.
+***
+
 Login as `level2`.
 ```shell
 ┌──$ [~/42/2022/rainfall]

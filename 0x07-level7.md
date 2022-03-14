@@ -1,3 +1,7 @@
+## TLTR;
+
+***
+
 Login as `level7`.
 ```shell
 ┌──$ [~/42/2022/rainfall]
@@ -198,7 +202,7 @@ Dump of assembler code for function puts@plt:
    0x0804840b <+11>:	jmp    0x80483a0
 End of assembler dump.
 (gdb) x 0x8049928
-0x8049928 <puts@got.plt>:	0x08048406k
+0x8049928 <puts@got.plt>:	0x08048406
 (gdb) quit
 ```
 
